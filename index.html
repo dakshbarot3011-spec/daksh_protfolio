@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>DAKSH®</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="DAKSH home">DAKSH<sup>®</sup></a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="main" id="nav" aria-label="Main">
+      <a href="#graphic">Work</a>
+      <a href="#motion">2D Motion</a>
+      <a href="#sketchbook">Sketchbook</a>
+      <a href="#carousel">Carousel</a>
+      <a href="#contactinfo">Contact</a>
+      <a href="#software">Tools</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO: draggable 3D ring of projects around the portrait -->
+<section class="hero" aria-label="Introduction">
+  <div class="wrap">
+    <p class="mono">Graphic design student · Surat, India</p>
+    <h1>DAKSH<sup>®</sup></h1>
+    <p class="lead">Graphic design student working across brand identity, posters, packaging, editorial layout, illustration and 2D motion. A collection of coursework and self-initiated projects.</p>
+    <div class="cta">
+      <a class="btn primary" href="#graphic">See the work</a>
+      <a class="btn" href="#contactinfo">Get in touch</a>
+      <button class="btn" id="photoBtn" type="button">Add your photo</button>
+      <button class="btn" id="photoRm" type="button" hidden>Remove photo</button>
+    </div>
+  </div>
+  <div class="stage" id="stage"><div class="world" id="world"><div class="floor"></div><button class="core" id="heroDisc" type="button" aria-label="Add or change your photo"><span id="heroAa">D</span><img id="heroPhoto" alt="Portrait of Daksh" hidden></button><div class="ring3d" id="ring"></div></div></div>
+  <div class="ringbar"><button class="btn sm" id="rPrev" type="button" aria-label="Turn left">←</button><span class="mono">Drag to spin · click a project to open</span><button class="btn sm" id="rNext" type="button" aria-label="Turn right">→</button><button class="btn sm" id="rPause" type="button">Pause</button></div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="marq"></div></div>
+
+<!-- GRAPHIC DESIGN -->
+<section class="s" id="graphic">
+  <div class="wrap">
+    <div class="s-head reveal"><h2>Graphic <span class="lime">design</span></h2><p>Brand identities, posters, packaging and editorial layouts from coursework and self-initiated briefs. Upload your own images into any frame below.</p></div>
+    <div class="gridgfx" id="gGfx"></div>
+  </div>
+</section>
+
+<!-- 2D MOTION -->
+<section class="s" id="motion">
+  <div class="wrap">
+    <div class="s-head reveal"><h2>2D motion graphics<br>&amp; <span class="lime">animation</span></h2><p>Characters, logos, type and ads that move with intent. Hover a card to preview, click to open full screen. Upload MP4 or GIF files into any card.</p></div>
+    <div class="grid2d" id="g2d"></div>
+  </div>
+</section>
+
+<!-- SKETCHBOOK (flat 2D, replaces the old 3D section) -->
+<section class="s" id="sketchbook">
+  <div class="wrap">
+    <div class="s-head reveal"><h2>Type, pattern<br>&amp; <span class="lime">illustration</span></h2><p>Lettering, icon sets, repeat patterns and colour studies. The small experiments that feed the bigger projects. Upload images into any tile.</p></div>
+    <div class="gridsk" id="gSk"></div>
+  </div>
+</section>
+
+<!-- CAROUSEL POST: one post, 4 pages in a single row -->
+<section class="s" id="carousel">
+  <div class="wrap">
+    <div class="s-head reveal"><h2>Carousel <span class="lime">post</span></h2><p>One post, four pages, laid out side by side in a single row and sized 4:5 for Instagram. Upload your design into each page.</p></div>
+    <div class="carrow" id="carRow"></div>
+  </div>
+</section>
+
+<!-- CONTACT PAGE (editable, replaces the reel section) -->
+<section class="contactsec" id="contactinfo" aria-labelledby="ciTitle">
+  <div class="wrap">
+    <h2 id="ciTitle" class="reveal">LET'S TALK.<br><em>SAY HELLO.</em></h2>
+    <div class="ci" id="contactCard"></div>
+    <p class="mono ci-note">Click any text above to edit it. Changes save in this browser.</p>
+  </div>
+</section>
+
+<!-- DESIGN TOOLS (editable) -->
+<section class="s" id="software">
+  <div class="wrap">
+    <div class="s-head reveal"><h2>Design <span class="lime">tools</span></h2><p>The software behind the work. Click any name, note or percentage to edit it, or add and remove tools to match your own skills.</p></div>
+    <div class="sw-grid" id="swGrid"></div>
+    <div class="sw-actions"><button class="btn" id="swAdd" type="button">+ Add tool</button><button class="btn" id="swReset" type="button">Reset to defaults</button></div>
+  </div>
+</section>
+
+<!-- ABOUT / SERVICES -->
+<section class="s" id="about">
+  <div class="wrap about">
+    <div class="reveal">
+      <p class="mono" style="margin-bottom:18px">About</p>
+      <p class="big-p">I start with the grid and the idea, then give the frame a little motion.</p>
+      <p>I'm a graphic design student building a portfolio across brand identity, poster and packaging design, editorial layout, illustration and 2D motion. Each project began as a brief and ended as something I can explain: the idea, the choices and the tools.</p>
+    </div>
+    <ul class="svc reveal">
+      <li><b>Brand identity</b><span>Logo · Palette · Type</span></li>
+      <li><b>Poster &amp; packaging</b><span>Typography · Print · Dielines</span></li>
+      <li><b>Editorial layout</b><span>Grids · Spreads · Covers</span></li>
+      <li><b>Illustration &amp; pattern</b><span>Vector · Lettering · Icons</span></li>
+      <li><b>2D motion</b><span>Logo · Type · Social</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="mono" style="margin-bottom:18px">Let's work together</p>
+    <h2>Let's make <span class="lime">something.</span></h2>
+    <div class="mail">
+      <span class="btn primary" id="mailText" style="cursor:text;user-select:all">hello@yourdomain.com</span>
+      <button class="btn" id="copyMail">Copy email</button>
+    </div>
+    <nav class="social" aria-label="Social links">
+      <a href="#">Instagram</a><a href="#">Behance</a><a href="#">Vimeo</a><a href="#">LinkedIn</a>
+    </nav>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span class="mono">© DAKSH® · Graphic design student portfolio</span><span class="mono">Brand · Print · Illustration · 2D motion</span></div></footer>
+
+<!-- Project viewer -->
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="m-inner">
+    <div class="m-stage" id="mStage"></div>
+    <aside class="m-side">
+      <div><p class="mono cat" id="mCat" data-f="cat"></p><h2 id="mTitle" data-f="title"></h2></div>
+      <p class="desc" id="mDesc" data-f="desc"></p>
+      <div><p class="mono" style="margin:0 0 8px">Software used</p><ul class="chips" id="mSw"></ul></div>
+      <div class="m-btns">
+        <button class="btn sm primary" id="mUp">Upload / replace</button>
+        <button class="btn sm" id="mRm">Remove file</button>
+        <button class="btn sm" id="mFs">Full screen</button>
+        <button class="btn sm" id="mEdit">Edit details</button>
+      </div>
+      <div class="m-nav">
+        <button class="iconbtn" id="mPrev" aria-label="Previous project">←</button>
+        <span class="mono" id="mCount"></span>
+        <button class="iconbtn" id="mNext" aria-label="Next project">→</button>
+        <button class="iconbtn" id="mClose" aria-label="Close">✕</button>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<input type="file" id="picker" hidden accept="video/mp4,video/webm,video/quicktime,image/gif,image/png,image/jpeg,image/webp">
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
